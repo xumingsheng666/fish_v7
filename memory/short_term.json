@@ -1,0 +1,321 @@
+{
+  "date": "2025-11-03",
+  "decisions": [
+    {
+      "action": "test",
+      "current_do": 5.5,
+      "predict_do": 5.2,
+      "timestamp": "2025-11-03T00:36:42.375146"
+    },
+    {
+      "timestamp": "2025-11-03T01:49:36.310535",
+      "trigger_reason": null,
+      "action": "keep_off",
+      "current_do": 8.14,
+      "predict_do": null,
+      "threshold": {
+        "min": 5.0,
+        "max": 6.0,
+        "reasoning": "基础5.0-6.0 + 无调整",
+        "valid_until": "2025-11-03T07:49:36.310148"
+      },
+      "risk_level": "LOW",
+      "duration": null,
+      "next_check": 30,
+      "execution_status": "no_action"
+    },
+    {
+      "timestamp": "2025-11-03T09:57:52.958542",
+      "trigger_reason": null,
+      "action": "keep_off",
+      "current_do": 6.62,
+      "predict_do": null,
+      "threshold": {
+        "min": 5.2,
+        "max": 6.2,
+        "reasoning": "基础5.0-6.0 + 喂食期(+0.2)",
+        "valid_until": "2025-11-03T15:57:52.958195"
+      },
+      "risk_level": "LOW",
+      "duration": null,
+      "next_check": 30,
+      "execution_status": "no_action"
+    },
+    {
+      "action": "keep_off",
+      "current_do": 6.91,
+      "predict_do": null,
+      "duration": null,
+      "next_check": 30,
+      "threshold": {
+        "min": 5.2,
+        "max": 6.5,
+        "last_updated": "2025-11-03 10:33:13"
+      },
+      "reasoning": "低风险，正常监控",
+      "pipeline_summary": {
+        "total_stages": 5,
+        "stages": [
+          {
+            "stage": 1,
+            "name": "数据采集",
+            "time": "2025-11-03T10:33:20.511055",
+            "status": "partial"
+          },
+          {
+            "stage": 2,
+            "name": "小模型预测",
+            "predictions": {
+              "do_after_30min": null
+            },
+            "time": "2025-11-03T10:33:30.333204"
+          },
+          {
+            "stage": 3,
+            "name": "记忆检索",
+            "retrieved_items": 1,
+            "time": "2025-11-03T10:33:30.333345"
+          },
+          {
+            "stage": 4,
+            "name": "多层决策",
+            "risk": "LOW",
+            "decision": "keep_off",
+            "time": "2025-11-03T10:33:30.333443"
+          },
+          {
+            "stage": 5,
+            "name": "参数计算",
+            "time": "2025-11-03T10:33:30.333475"
+          }
+        ],
+        "execution_time": "2025-11-03T10:33:30.334113"
+      },
+      "timestamp": "2025-11-03T10:33:30.334144"
+    },
+    {
+      "timestamp": "2025-11-03T10:59:04.877668",
+      "trigger_reason": null,
+      "action": "keep_off",
+      "current_do": 7.16,
+      "predict_do": null,
+      "threshold": {
+        "min": 5.0,
+        "max": 6.0,
+        "reasoning": "基础5.0-6.0 + 无调整",
+        "valid_until": "2025-11-03T16:59:04.877296"
+      },
+      "risk_level": "LOW",
+      "duration": null,
+      "next_check": 30,
+      "execution_status": "no_action"
+    },
+    {
+      "timestamp": "2025-11-03T11:31:48.849813",
+      "trigger_reason": null,
+      "action": "keep_off",
+      "current_do": 6.97,
+      "predict_do": null,
+      "threshold": {
+        "min": 5.0,
+        "max": 6.0,
+        "reasoning": "基础5.0-6.0 + 无调整",
+        "valid_until": "2025-11-03T17:31:48.849437"
+      },
+      "risk_level": "LOW",
+      "duration": null,
+      "next_check": 30,
+      "execution_status": "no_action",
+      "evaluation": {
+        "summary": "待评估",
+        "significance": "normal"
+      }
+    },
+    {
+      "timestamp": "2025-11-03T12:01:52.745094",
+      "trigger_reason": null,
+      "action": "keep_off",
+      "current_do": 6.64,
+      "predict_do": 5.81,
+      "threshold": {
+        "min": 5.0,
+        "max": 6.0,
+        "reasoning": "基础5.0-6.0 + 无调整",
+        "valid_until": "2025-11-03T18:01:52.744772"
+      },
+      "risk_level": "LOW",
+      "duration": null,
+      "next_check": 30,
+      "execution_status": "no_action",
+      "evaluation": {
+        "summary": "待评估",
+        "significance": "normal"
+      }
+    },
+    {
+      "timestamp": "2025-11-03T12:31:56.734926",
+      "trigger_reason": null,
+      "action": "keep_off",
+      "current_do": 6.28,
+      "predict_do": 5.65,
+      "threshold": {
+        "min": 5.0,
+        "max": 6.0,
+        "reasoning": "基础5.0-6.0 + 无调整",
+        "valid_until": "2025-11-03T18:31:56.734744"
+      },
+      "risk_level": "LOW",
+      "duration": null,
+      "next_check": 30,
+      "execution_status": "no_action",
+      "evaluation": {
+        "summary": "待评估",
+        "significance": "normal"
+      }
+    },
+    {
+      "timestamp": "2025-11-03T13:02:01.575935",
+      "trigger_reason": null,
+      "action": "keep_off",
+      "current_do": 5.94,
+      "predict_do": 5.39,
+      "threshold": {
+        "min": 5.0,
+        "max": 6.0,
+        "reasoning": "基础5.0-6.0 + 无调整",
+        "valid_until": "2025-11-03T19:02:01.575718"
+      },
+      "risk_level": "LOW",
+      "duration": null,
+      "next_check": 24,
+      "execution_status": "no_action",
+      "evaluation": {
+        "summary": "待评估",
+        "significance": "normal"
+      }
+    },
+    {
+      "timestamp": "2025-11-03T13:26:06.177869",
+      "trigger_reason": null,
+      "action": "keep_off",
+      "current_do": 5.68,
+      "predict_do": 5.21,
+      "threshold": {
+        "min": 5.0,
+        "max": 6.0,
+        "reasoning": "基础5.0-6.0 + 无调整",
+        "valid_until": "2025-11-03T19:26:06.177599"
+      },
+      "risk_level": "LOW",
+      "duration": null,
+      "next_check": 24,
+      "execution_status": "no_action",
+      "evaluation": {
+        "summary": "待评估",
+        "significance": "normal"
+      }
+    },
+    {
+      "timestamp": "2025-11-03T13:50:11.367580",
+      "trigger_reason": null,
+      "action": "keep_off",
+      "current_do": 6.18,
+      "predict_do": null,
+      "threshold": {
+        "min": 5.0,
+        "max": 6.0,
+        "reasoning": "基础5.0-6.0 + 无调整",
+        "valid_until": "2025-11-03T19:50:11.367243"
+      },
+      "risk_level": "LOW",
+      "duration": null,
+      "next_check": 24,
+      "execution_status": "no_action",
+      "evaluation": {
+        "summary": "待评估",
+        "significance": "normal"
+      }
+    },
+    {
+      "timestamp": "2025-11-03T14:14:13.618341",
+      "trigger_reason": null,
+      "action": "keep_off",
+      "current_do": 6.62,
+      "predict_do": null,
+      "threshold": {
+        "min": 5.2,
+        "max": 6.2,
+        "reasoning": "基础5.0-6.0 + 喂食期(+0.2)",
+        "valid_until": "2025-11-03T20:14:13.617869"
+      },
+      "risk_level": "LOW",
+      "duration": null,
+      "next_check": 24,
+      "execution_status": "no_action",
+      "evaluation": {
+        "summary": "待评估",
+        "significance": "normal"
+      }
+    },
+    {
+      "timestamp": "2025-11-03T14:38:16.606845",
+      "trigger_reason": null,
+      "action": "keep_off",
+      "current_do": 6.66,
+      "predict_do": null,
+      "threshold": {
+        "min": 5.2,
+        "max": 6.2,
+        "reasoning": "基础5.0-6.0 + 喂食期(+0.2)",
+        "valid_until": "2025-11-03T20:38:16.606505"
+      },
+      "risk_level": "LOW",
+      "duration": null,
+      "next_check": 24,
+      "execution_status": "no_action",
+      "evaluation": {
+        "summary": "待评估",
+        "significance": "normal"
+      }
+    },
+    {
+      "timestamp": "2025-11-03T15:02:23.574342",
+      "trigger_reason": null,
+      "action": "keep_off",
+      "current_do": 6.67,
+      "predict_do": null,
+      "threshold": {
+        "min": 5.2,
+        "max": 6.2,
+        "reasoning": "基础5.0-6.0 + 喂食期(+0.2)",
+        "valid_until": "2025-11-03T21:02:23.573990"
+      },
+      "risk_level": "LOW",
+      "duration": null,
+      "next_check": 24,
+      "execution_status": "no_action",
+      "evaluation": {
+        "summary": "待评估",
+        "significance": "normal"
+      }
+    },
+    {
+      "timestamp": "2025-11-03T15:26:25.841926",
+      "trigger_reason": null,
+      "action": "keep_off",
+      "current_do": 6.54,
+      "predict_do": null,
+      "threshold": {
+        "min": 5.2,
+        "max": 6.2,
+        "reasoning": "基础5.0-6.0 + 喂食期(+0.2)",
+        "valid_until": "2025-11-03T21:26:25.841617"
+      },
+      "risk_level": "LOW",
+      "duration": null,
+      "next_check": 24,
+      "execution_status": "no_action"
+    }
+  ],
+  "efficiency_records": []
+}
